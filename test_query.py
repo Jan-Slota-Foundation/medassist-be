@@ -22,6 +22,10 @@ AGENT_URL = (
     "https://hadedvade.app.n8n.cloud/webhook/c09e05fe-34af-45f7-a76b-2b867729acbf"
 )
 
+SUB_AGENT_URL = (
+    "https://hadedvade.app.n8n.cloud/webhook/c09e05fe-34af-45f7-a76b-2b867729acbf"
+)
+
 
 # ---------------------------------------------------------
 # CONNECT TO IRIS + MODEL
@@ -324,15 +328,22 @@ def rerank_main_with_agent(
         print("\n[DEBUG] Agent response (main-dept):")
         print(json.dumps(_truncate_descs_in_obj(data), indent=2, ensure_ascii=False))
 
-    # expect [1,2,3] or {"order": [1,2,3]} or "1,2,3"
-    if isinstance(data, dict) and "order" in data:
-        order = data["order"]
-    elif isinstance(data, list):
-        order = data
-    elif isinstance(data, str):
-        order = [int(x.strip()) for x in data.split(',') if x.strip().isdigit()]
-    else:
-        # fallback – original order
+    output = data.get("output", "")
+    if isinstance(output, str):
+        # Strip markdown code blocks
+        output = output.strip()
+        if output.startswith("```"):
+            output = output.split("```")[1]
+            if output.startswith("json"):
+                output = output[4:]
+        output = output.strip()
+        try:
+            data = json.loads(output)
+        except json.JSONDecodeError:
+            pass
+
+    order = data.get("order", [])
+    if not isinstance(order, list):
         return payload["hits"]
 
     hits_by_number = {int(h["number"]): h for h in payload["hits"]}
@@ -411,18 +422,24 @@ def rerank_sub_with_agent(
     data = resp.json()
 
     if debug:
-        print("\n[DEBUG] Agent response (sub-dept):")
+        print("\n[DEBUG] Agent response (main-dept):")
         print(json.dumps(_truncate_descs_in_obj(data), indent=2, ensure_ascii=False))
 
-    if isinstance(data, dict) and "order" in data:
-        order = data["order"]
-    elif isinstance(data, list):
-        order = data
-    elif isinstance(data, str):
-        order = [int(x.strip()) for x in data.split(',') if x.strip().isdigit()]
-    else:
-        return payload["hits"]
+    output = data.get("output", "")
+    if isinstance(output, str):
+        # Strip markdown code blocks
+        output = output.strip()
+        if output.startswith("```"):
+            output = output.split("```")[1]
+            if output.startswith("json"):
+                output = output[4:]
+        output = output.strip()
+        try:
+            data = json.loads(output)
+        except json.JSONDecodeError:
+            pass
 
+    order = data.get("order", [])
     if not isinstance(order, list):
         return payload["hits"]
 
@@ -539,7 +556,7 @@ def test_query(user_query: str) -> None:
 
         # 4) rerank sub-departments via agent
         reranked_dept_hits = rerank_sub_with_agent(
-            agent_url=AGENT_URL,
+            agent_url=SUB_AGENT_URL,
             query=user_query,
             results=results,
             max_hits_for_agent=5,
