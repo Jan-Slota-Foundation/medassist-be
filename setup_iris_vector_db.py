@@ -98,7 +98,26 @@ for filename in all_files:
             return pd.Series([""] * len(df))
 
         # Extract relevant fields
-        department = get_col(df, ["oddeleni", "Oddělení", "Útvar/oddělení"])
+        department = get_col(df, ["oddeleni", "Oddělení", "Oddělení spisové služby", "Sekretariát OPZ", "Personální oddělení"])
+        raw_department = get_col(df, ["oddeleni", "Oddělení", "Útvar/oddělení"])
+
+        # Determine main department for this file:
+        # first non-empty value in 'oddeleni'
+        main_department = ""
+        for val in raw_department:
+            s = str(val).strip()
+            if s:
+                main_department = s
+                break
+
+        # Series with same main department for all rows in this file
+        main_department_series = pd.Series(
+            [main_department] * len(df)
+        )
+
+        department = raw_department
+
+
         process_name = get_col(df, ["proces", "Název procesu", "Proces", "Procesy"])
         
         # Combine description fields
@@ -113,19 +132,20 @@ for filename in all_files:
         description = desc1 + " " + desc2
         description = description.str.strip()
         
-        # Create a clean dataframe
         clean_df = pd.DataFrame({
+            "MainDepartment": main_department_series,
             "Department": department,
             "ProcessName": process_name,
             "Description": description,
-            "SourceFile": os.path.basename(filename)
+            "SourceFile": os.path.basename(filename),
         })
         
         # Create the text to embed: "Process Name: Description"
         # We add Department to the embedding text to improve context
         clean_df["FullText"] = (
-            "Oddělení: " + clean_df["Department"].fillna("") + 
-            ". Proces: " + clean_df["ProcessName"].fillna("") + 
+            "Hlavní útvar: " + clean_df["MainDepartment"].fillna("") +
+            ". Oddělení: " + clean_df["Department"].fillna("") +
+            ". Proces: " + clean_df["ProcessName"].fillna("") +
             ". Popis: " + clean_df["Description"].fillna("")
         )
         
@@ -166,18 +186,20 @@ for _, row in final_df.iterrows():
     for i, chunk in enumerate(chunks):
         # Reconstruct FullText for embedding to ensure context is preserved in every chunk
         full_text_chunk = (
-            "Oddělení: " + str(row["Department"]) + 
-            ". Proces: " + str(row["ProcessName"]) + 
+            "Hlavní útvar: " + str(row["MainDepartment"]) +
+            ". Oddělení: " + str(row["Department"]) +
+            ". Proces: " + str(row["ProcessName"]) +
             ". Popis: " + chunk
         )
-        
+         
         chunked_rows.append({
+            "MainDepartment": row["MainDepartment"],
             "Department": row["Department"],
             "ProcessName": row["ProcessName"],
             "Description": chunk, # We store the chunk as the description
             "SourceFile": row["SourceFile"],
-            "FullText": full_text_chunk
-        })
+             "FullText": full_text_chunk
+         })
 
 import numpy as np
 
@@ -199,7 +221,7 @@ final_df["Vector"] = embeddings.tolist()
 final_df["Vector_np"] = final_df["Vector"].apply(lambda v: np.array(v, dtype="float32"))
 
 # Define a key that identifies one process
-group_cols = ["Department", "ProcessName", "SourceFile"]
+group_cols = ["MainDepartment", "Department", "ProcessName", "SourceFile"]
 
 agg_df = (
     final_df
@@ -223,6 +245,7 @@ print(f"Creating table {TABLE_NAME}...")
 create_table_sql = f"""
 CREATE TABLE {TABLE_NAME} (
     ID IDENTITY,
+    MainDepartment VARCHAR(255),
     Department VARCHAR(255),
     ProcessName VARCHAR(500),
     Description LONGVARCHAR,
@@ -245,8 +268,8 @@ except Exception as e:
 print("Inserting data...")
 
 insert_query = f"""
-INSERT INTO {TABLE_NAME} (Department, ProcessName, Description, SourceFile, ProcessVector)
-VALUES (?, ?, ?, ?, TO_VECTOR(?, DOUBLE))
+INSERT INTO {TABLE_NAME} (MainDepartment, Department, ProcessName, Description, SourceFile, ProcessVector)
+VALUES (?, ?, ?, ?, ?, TO_VECTOR(?, DOUBLE))
 """
 
 # Prepare data for executemany
@@ -254,6 +277,7 @@ VALUES (?, ?, ?, ?, TO_VECTOR(?, DOUBLE))
 rows_to_insert = []
 for _, row in agg_df.iterrows():
     rows_to_insert.append([
+        str(row["MainDepartment"]),
         str(row["Department"]),
         str(row["ProcessName"]),
         str(row["Description"]),
@@ -269,23 +293,133 @@ except Exception as e:
     print(f"Error inserting data: {e}")
 
 # ---------------------------------------------------------
-# 6. TEST SEARCH
+# 6. CREATE MAIN-DEPARTMENT VECTORS
 # ---------------------------------------------------------
-print("\nTesting Search: 'Who handles IT security?' (Kdo řeší bezpečnost IT?)")
-test_query = "query: Kdo řeší bezpečnost IT?" # e5 query prefix
-query_vector = model.encode(test_query, normalize_embeddings=True).tolist()
-query_vector_str = str(query_vector)
+MAIN_DEPT_TABLE = "Hospital.MainDeptVectors"
 
-search_sql = f"""
-SELECT TOP 3 Department, ProcessName, Description, SourceFile 
-FROM {TABLE_NAME}
-ORDER BY VECTOR_DOT_PRODUCT(ProcessVector, TO_VECTOR(?, DOUBLE)) DESC
+print(f"Creating table {MAIN_DEPT_TABLE}...")
+create_main_table_sql = f"""
+CREATE TABLE {MAIN_DEPT_TABLE} (
+    ID IDENTITY,
+    MainDepartment VARCHAR(255),
+    Description LONGVARCHAR,
+    DeptVector VECTOR(DOUBLE, {VECTOR_DIMENSIONS})
+)
 """
 
-cursor.execute(search_sql, [query_vector_str])
-results = cursor.fetchall()
+try:
+    cursor.execute(f"DROP TABLE IF EXISTS {MAIN_DEPT_TABLE}")
+    cursor.execute(create_main_table_sql)
+    print("MainDept table created.")
+except Exception as e:
+    print(f"Error creating main-dept table: {e}")
+    exit()
 
-for row in results:
-    print(f"\nDept: {row[0]}\nProcess: {row[1]}\nDesc: {row[2][:100]}...")
+print("Aggregating main-department vectors...")
+
+# Aggregate by MainDepartment
+# We want to include the list of sub-departments in the description
+main_agg = (
+    agg_df
+    .groupby("MainDepartment")
+    .agg({
+        # Collect unique departments
+        "Department": lambda depts: ", ".join(sorted(set([str(d) for d in depts if str(d).strip()]))),
+        # Combine descriptions of all processes under this main department
+        "Description": lambda descs: " ".join(descs),
+        # Average vector
+        "Vector_np": lambda vs: np.mean(np.stack(vs), axis=0),
+    })
+    .reset_index()
+)
+
+# Combine Department list into Description
+main_agg["Description"] = (
+    "Sub-departments: " + main_agg["Department"] + ". " + 
+    main_agg["Description"]
+)
+
+main_agg["Vector"] = main_agg["Vector_np"].apply(lambda v: v.tolist())
+
+insert_main = f"""
+INSERT INTO {MAIN_DEPT_TABLE} (MainDepartment, Description, DeptVector)
+VALUES (?, ?, TO_VECTOR(?, DOUBLE))
+"""
+
+rows_main = []
+for _, row in main_agg.iterrows():
+    rows_main.append([
+        str(row["MainDepartment"]),
+        str(row["Description"]),
+        str(row["Vector"]),
+    ])
+
+try:
+    cursor.executemany(insert_main, rows_main)
+    conn.commit()
+    print("Main-department vectors inserted.")
+except Exception as e:
+    print(f"Error inserting main-dept data: {e}")
+
+# ---------------------------------------------------------
+# 6. TEST SEARCH
+# ---------------------------------------------------------
+def search_main_department(conn, model, question, top_k=3):
+    cursor = conn.cursor()
+    query = f"query: {question}"
+    q_vec = model.encode(query, normalize_embeddings=True).tolist()
+    q_vec_str = str(q_vec)
+
+    sql = """
+    SELECT TOP ? MainDepartment,
+           Description,
+           VECTOR_DOT_PRODUCT(DeptVector, TO_VECTOR(?, DOUBLE)) AS score
+    FROM Hospital.MainDeptVectors
+    ORDER BY score DESC
+    """
+
+    cursor.execute(sql, [top_k, q_vec_str])
+    rows = cursor.fetchall()
+
+    return [
+        {"MainDepartment": r[0], "Description": r[1], "score": float(r[2])}
+        for r in rows
+    ]
+
+
+def search_within_main_department(conn, model, question, main_dept, top_k=5):
+    cursor = conn.cursor()
+    query = f"query: {question}"
+    q_vec = model.encode(query, normalize_embeddings=True).tolist()
+    q_vec_str = str(q_vec)
+
+    sql = f"""
+    SELECT TOP {top_k}
+        MainDepartment,
+        Department,
+        ProcessName,
+        Description,
+        SourceFile,
+        VECTOR_DOT_PRODUCT(ProcessVector, TO_VECTOR(?, DOUBLE)) AS score
+    FROM Hospital.ProcessVectors
+    WHERE MainDepartment = ?
+    ORDER BY score DESC
+    """
+
+    cursor.execute(sql, [q_vec_str, main_dept])
+    rows = cursor.fetchall()
+
+    return [
+        {
+            "MainDepartment": r[0],
+            "Department": r[1],
+            "ProcessName": r[2],
+            "Description": r[3],
+            "SourceFile": r[4],
+            "score": float(r[5]),
+        }
+        for r in rows
+    ]
+
 
 conn.close()
