@@ -1,0 +1,5 @@
+pytest
+sentence-transformers
+# Ensure you install the IRIS python driver used in `test_query.py`.
+# The package name varies by packaging and environment. If this project uses 'iris' module,
+# install it according to your local instructions (for example, via iris package installer or Conda).

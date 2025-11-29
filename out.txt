@@ -1,0 +1,403 @@
+Total test cases: 191
+Wrong / non-top-1 cases: 25
+
+================================================================================
+Case #1
+Question: Na koho se obrátit ohledně spisové služby a vedení pošty?
+Expected department: Sekretariát OPZ
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Úsek administrativní podpory | Process=Spisová služba | score=0.8416
+     Desc: Vede archiv OPV - a to zejména archiv smluv, archiv spisové agendy veřejných zakázek a ostatní spisovou agendu, jakož i archiv ostatní dokumentace, včetně archivu vedoucího OPV. Zajišťuje skartační řízení,
+  2. Dept=Sekretariát OPZ | Process=Spisová služba | score=0.8412
+     Desc: | Pošta je vedena ve dvou knihách - sekretariátní a personalistické. Sekretariát předává dokumenty z datových schránek, v případě potřeby je tiskne. WISPI funguje dobře, avšak od roku 2027 se očekává nový systém. Pošta se z DN nosí dvakrát denně. Vst...
+  3. Dept=Oddělení spisové služby | Process=Agenda spisové a archivní služby | score=0.8411
+     Desc: Odpovídá za zpracování a řádný chod agend Oddělení spisové služby: činnost ústředních spisoven a centrálních podatelen FN Brno, koordinace zákonných a kvalifikovaných požadavků zacházení s dokumenty FN Brno, dohled nad vyřazováním dokumentů jednotliv...
+  4. Dept=Oddělení spisové služby | Process=Administrace IS a datové schránky | score=0.8344
+     Desc: Je administrátorem datové schránky FN Brno a IS WISPI-SSL a IS WISPI-ASA.
+  5. Dept=Oddělení spisové služby | Process=Evidence razítek | score=0.8260
+     Desc: Vede ústřední evidenci služebních a lékařských razítek ve FN Brno.
+================================================================================
+Case #2
+Question: Potřebuji informace o organizační struktuře, systemizaci nebo organizačních změnách. Kdo mi s tím pomůže?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: 3
+Top results:
+  1. Dept=Sekretariát ředitelství | Process=Informování MZ ČR o organizačních změnách | score=0.8530
+     Desc: Odpovídá za informování MZ ČR o organizačních změnách na I.-III. organizační úrovni dle požadavku MZ ČR.
+  2. Dept=Sekretariát ředitelství | Process=Informace ke Kamerovému systému | score=0.8372
+     Desc: Spolupracuje s vedoucím Centrálního velínu poskytováním mu informací ke Kamerovému systému.
+  3. Dept=Oddělení organizace řízení | Process=Systemizace | score=0.8334
+     Desc: Zajišťuje koncepci organizačních vztahů a připravuje systemizaci ve FN Brno v souladu se záměry a rozhodnutími vedení FN Brno. | Oddělení v rámci systemizace vidí u každého pracovního místa obsazení "židlí" i úvazků, a to včetně situací, kdy jednu "ž...
+  4. Dept=Oddělení systémové infrastruktury a Telco (OSIT) | Process=Rozvoj a modernizace síťové a telefonní infrastruktury | score=0.8327
+     Desc: Při plánování rozpočtu například nevíme, co nemocnice potřebuje - nemáme žádný plán dalšího rozvoje. CI není drahé, ale IT je drahé, a je nutné si uvědomit, kdo je vlastně garantem a zadavatelem. Nejvíc mě frustruje, když například lékař řekne, že ch...
+  5. Dept=Sekretariát ředitelství | Process=Zveřejňování informací a přehledů | score=0.8272
+     Desc: Zajišťuje zveřejňování důležitých informací z Kanceláře ředitele, včetně uveřejnění měsíčních přehledů z oblasti personalistiky a ekonomiky v systému Share Point.
+================================================================================
+Case #3
+Question: Kdo zajišťuje tvorbu a vedení modulu systemizace v PMS a kontrolu pracovních míst?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Personální oddělení | Process=Personální a mzdový systém (PMS) | score=0.8417
+     Desc: Zadává pracovní údaje do PMS, provádí měsíční zpracování a distribuci sestav, kontroluje limity přesčasů. | Probíhá měsíční uzávěrka a kontrola sestav.
+  2. Dept=Oddělení organizace řízení | Process=Systemizace | score=0.8344
+     Desc: Zajišťuje koncepci organizačních vztahů a připravuje systemizaci ve FN Brno v souladu se záměry a rozhodnutími vedení FN Brno. | Oddělení v rámci systemizace vidí u každého pracovního místa obsazení "židlí" i úvazků, a to včetně situací, kdy jednu "ž...
+  3. Dept=Oddělení organizace řízení | Process=Personální a mzdový systém | score=0.8308
+     Desc: Zajišťuje v PMS tvorbu a vedení modulu systemizace, včetně tvorby a kontroly pracovních míst a dalších činností s tím souvisejících. | Oddělení používá pomocné organizační stromy, aby bylo schopno provádět kontroly, například pro ekonomy, kteří mají ...
+  4. Dept=Oddělení vzdělávání a péče o zaměstnance | Process=Master of hospital management (MHM) | score=0.8284
+     Desc: Zajišťuje realizaci manažerského studijního programu FN Brno Master of hospital management (MHM). | Studium MHM je v současnosti ve třetím běhu. OVPZ studium administruje pro vlastní zaměstnance FN Brno. Výuka probíhá v pátek a sobotu; OVPZ má na tut...
+  5. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Systém řízení kvality - metodické vedení | score=0.8280
+     Desc: Odpovídá za zpracování a řádný chod agend systému řízení kvality a bezpečí poskytovaných služeb (SŘK) ve FN Brno a metodické vedení útvarů FN Brno v této agendě.
+================================================================================
+Case #4
+Question: Kdo aktualizuje číselníky PMS a spolupracuje s personalistkami při aktualizaci pracovních míst a číselníků?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: 3
+Top results:
+  1. Dept=Personální oddělení | Process=Personální a mzdový systém (PMS) | score=0.8233
+     Desc: Zadává pracovní údaje do PMS, provádí měsíční zpracování a distribuci sestav, kontroluje limity přesčasů. | Probíhá měsíční uzávěrka a kontrola sestav.
+  2. Dept=Personální oddělení | Process=Výkazy (součást PMS) | score=0.8230
+     Desc: Není definováno v OŘ. | Výkazy mají být odevzdány do 1. dne měsíce do 15:00. Kliniky termín často nedodrží. Výkazy se podepisují a uzamykají primáři, kteří nemají vždy čas. Oddělení obdrží informaci o uzamčení a pokračuje v práci. Data se již nepřepi...
+  3. Dept=Oddělení organizace řízení | Process=Personální a mzdový systém | score=0.8199
+     Desc: Zajišťuje v PMS tvorbu a vedení modulu systemizace, včetně tvorby a kontroly pracovních míst a dalších činností s tím souvisejících. | Oddělení používá pomocné organizační stromy, aby bylo schopno provádět kontroly, například pro ekonomy, kteří mají ...
+  4. Dept=Personální oddělení | Process=Přijímání a převádění zaměstnanců | score=0.8191
+     Desc: Zajišťuje personální a mzdovou agendu v oblasti přijímání zaměstnanců a jejich převádění v rámci FN Brno včetně zařazování do modulu systemizace. Provádí platové zařazení dle vzdělání, pracovní náplně a praxe. Eviduje odbornou způsobilost a doklady o...
+  5. Dept=Sekretariát OPZ | Process=Spisová služba | score=0.8191
+     Desc: | Pošta je vedena ve dvou knihách - sekretariátní a personalistické. Sekretariát předává dokumenty z datových schránek, v případě potřeby je tiskne. WISPI funguje dobře, avšak od roku 2027 se očekává nový systém. Pošta se z DN nosí dvakrát denně. Vst...
+================================================================================
+Case #5
+Question: Kdo aktualizuje "organizační stromy" v PMS a informuje EO o ukončených pracovních poměrech?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Personální oddělení | Process=Ukončování pracovních poměrů | score=0.8454
+     Desc: Zajišťuje personální a mzdovou agendu v oblasti ukončování pracovních poměrů. | Výstupní list je elektronický. Personální oddělení jej vyplní, ostatní útvary potvrzují elektronicky (IT - karta, klinika - klíče, razítka). Zaměstnanci dostávají informa...
+  2. Dept=Oddělení organizace řízení | Process=Personální a mzdový systém | score=0.8396
+     Desc: Zajišťuje v PMS tvorbu a vedení modulu systemizace, včetně tvorby a kontroly pracovních míst a dalších činností s tím souvisejících. | Oddělení používá pomocné organizační stromy, aby bylo schopno provádět kontroly, například pro ekonomy, kteří mají ...
+  3. Dept=Oddělení koncových stanic a podpory (OKOS) | Process=Evidence a vyřazování | score=0.8386
+     Desc: Pravidelně provádí evidenci koncových pracovišť IT, vydává odborné posudky k vyřazení HW a projektuje a řeší požadavky na HW s ohledem na provoz FN Brno.
+  4. Dept=Personální oddělení | Process=Výkazy (součást PMS) | score=0.8321
+     Desc: Není definováno v OŘ. | Výkazy mají být odevzdány do 1. dne měsíce do 15:00. Kliniky termín často nedodrží. Výkazy se podepisují a uzamykají primáři, kteří nemají vždy čas. Oddělení obdrží informaci o uzamčení a pokračuje v práci. Data se již nepřepi...
+  5. Dept=Personální oddělení | Process=Personální a mzdový systém (PMS) | score=0.8280
+     Desc: Zadává pracovní údaje do PMS, provádí měsíční zpracování a distribuci sestav, kontroluje limity přesčasů. | Probíhá měsíční uzávěrka a kontrola sestav.
+================================================================================
+Case #6
+Question: Potřebuji získat informace pro studijní účely nebo podat žádost. Kdo mi s tím pomůže?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: 4
+Top results:
+  1. Dept=Úsek administrativní podpory | Process=Přístup k informacím | score=0.8321
+     Desc: Poskytuje ve vybraných administrativně a právně nekomplikovaných případech výpisy ze zdravotnické dokumentace.
+  2. Dept=Úsek medicínského práva | Process=Přístup k informacím | score=0.8281
+     Desc: Ověřuje, organizuje a vyřizuje žádosti klientů vztahující se k nakládání se zdravotnickou dokumentací pacientů FN Brno. Metodicky vede Úsek administrativní podpory v rozsahu, ve kterém Úsek administrativní podpory poskytuje kopie ze zdravotnické doku...
+  3. Dept=Oddělení vzdělávání a péče o zaměstnance | Process=Stáže a praxe | score=0.8269
+     Desc: Podílí se a spolupracuje s útvary na zajišťování stáží, praxí, exkurzí škol, jiných PZS a dalších osob. | OVPZ administruje smlouvy na praxe a stáže studentů SŠ, VŠ a VOŠ ve spolupráci s NLZP. V případě, že neexistuje smlouva se školou (rámcová), při...
+  4. Dept=Oddělení organizace řízení | Process=Studijní agenda | score=0.8269
+     Desc: Zajišťuje agendu poskytování informací pro studijní účely, zpracovává žádosti a spolupracuje se zdravotnickými i nezdravotnickými útvary FN Brno. | Oddělení na základě avíza od EO sleduje zaměstnance vedené v rejstřících a hlídá je z hlediska studijn...
+  5. Dept=Sekretariát ředitelství | Process=Informace ke Kamerovému systému | score=0.8252
+     Desc: Spolupracuje s vedoucím Centrálního velínu poskytováním mu informací ke Kamerovému systému.
+================================================================================
+Case #7
+Question: Kdo odpovídá za tvorbu a aktualizaci provozního řádu FN Brno a připomínkování organizačních řádů útvarů?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8643
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+  2. Dept=Sekretariát ředitelství | Process=Základní dokumenty FN Brno | score=0.8579
+     Desc: Odpovídá za zpracování základních dokumentů FN Brno - Zřizovací listina, Statut FN Brno, Organizační řád FN Brno - a jejich aktualizaci.
+  3. Dept=Sekretariát Centra informatiky | Process=Podpora řízení a provozu | score=0.8506
+     Desc: Řízení služeb, provozu a správy IT pro FN Brno v odpovědnosti CI, podíl na strategickém řízení v oblasti IT celé FN Brno. Asistentka zajišťuje následující činnosti: 1.	Samostatnou činnost podle pokynů a příkazů NI - řízení služeb, provozu a správy IT...
+  4. Dept=Oddělení interního auditu a kontroly (OIAK) | Process=Základní dokumenty řízení | score=0.8486
+     Desc: Řídí se směrnicemi Organizační řád FN Brno, Provozní řád FN Brno, Spisový řád FN Brno, dalšími směrnicemi, pracovními postupy, příkazy, oběžníky a rozhodnutími ředitele FN Brno, externími právními předpisy a vlastní řídicí dokumentací (Organizační řá...
+  5. Dept=Sekretariát ředitelství | Process=Organizace a plánování schůzek ředitele | score=0.8464
+     Desc: Odpovídá za organizaci a plánování schůzek ředitele FN Brno se zaměstnanci a dalšími subjekty.
+================================================================================
+Case #8
+Question: Kdo schvaluje účast na regionálních, vnitrostátních i mezinárodních projektech a klinických hodnoceních?
+Expected department: Náměstek pro VaV
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=OŘP | Process=Příprava dotačního projektu | score=0.8357
+     Desc: Všechny projekty, na kterých participuje OŘP, jsou projekty financované, nebo spolufinancované dotacemi. Příprava projektu začíná již v okamžiku, kdy jsou informace o dotační výzvě (aktuální/plánované) poskytnuty relevatním útvarům (klinikám/ústavům/...
+  2. Dept=Oddělení klinických studií | Process=Administrativní podpora KH | score=0.8323
+     Desc: Administrativní podpora klinických hodnocení ve FN Brno - Zabývá se managementem, realizací a konzultační činností pro klinická hodnocení a na vyžádání poskytuje služby pro útvary FN Brno. - Podílí se na přípravě finanční části smluv se zadavateli KH...
+  3. Dept=Oddělení vědy a výzkumu | Process=Interní granty | score=0.8285
+     Desc: Podpora VaV ve FN Brno - Interní granty (IG) Ve FN Brno jsou řešeny interní granty v členění: a) Nelékařský interní grant (NIG) pro nelékařský personál (NLZP a THP) s maximální  dobou řešení tří let b) Přístrojový interní grant (PIG) pro jednorázové ...
+  4. Dept=Úsek medicínského práva | Process=Klinické studie | score=0.8255
+     Desc: Vyřizuje agendu klinických studií léčiv a klinických hodnocení zdravotnických prostředků.
+  5. Dept=ORI | Process=Plánování investiční akce | score=0.8242
+     Desc: Námět na realizaci investiční akce přichází od vedení FN Brno. Je zaznamenán v tabulce návrhů na investici a čeká na definitivní schválení ze strany vedení. Již v této fázi však ORI začíná pracovat na studii proveditelnosti (SP). Ta je zpracovávána e...
+================================================================================
+Case #9
+Question: Kdo zajišťuje evidenci výzkumných projektů a klinických hodnocení (KH), na kterých se podílí FN Brno?
+Expected department: Oddělení vědy a výzkumu
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Oddělení klinických studií | Process=Administrativní podpora KH | score=0.8770
+     Desc: Administrativní podpora klinických hodnocení ve FN Brno - Zabývá se managementem, realizací a konzultační činností pro klinická hodnocení a na vyžádání poskytuje služby pro útvary FN Brno. - Podílí se na přípravě finanční části smluv se zadavateli KH...
+  2. Dept=Oddělení vědy a výzkumu | Process=Evidence a informační servis | score=0.8654
+     Desc: Správa databáze útvaru na intranetových stránkách a internetových stránkách nemocnice. Prostřednictvím internetové a intranetové sítě upozorňuje na vyhlášení veřejných soutěží a výzev, zveřejňuje aktuality v oblasti VaVaI, informace o schvalovacím pr...
+  3. Dept=Oddělení zdravotních pojišťoven | Process=Reporting | score=0.8458
+     Desc: Připravuje a odpovídá za správnost rozborů pro vedení FN Brno, EN a klinické útvary,
+  4. Dept=Kancelář ředitele | Process=Oblast činnosti Kanceláře ředitele | score=0.8441
+     Desc: Nezdravotnický útvar zajišťuje činnosti v oblasti organizace a řízení, včetně koordinace a kontroly plnění strategických úkolů, ochrany osobních údajů FN Brno, spisové a archivní služby a řízení kvality a bezpečí poskytovaných služeb.
+  5. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Dokumentace a indikátory kvality | score=0.8440
+     Desc: Odpovídá za zpracování dokumentů SŘK na celonemocniční úrovni dle standardů kvality ve spolupráci s příslušnými útvary FN Brno, sleduje a vyhodnocuje indikátory kvality na celonemocniční úrovni a ze závěrů navrhuje opatření k zvýšení efektivity SŘK v...
+================================================================================
+Case #10
+Question: Kdo koordinuje činnosti spojené s tvorbou, udržováním a zlepšováním SŘK útvaru a vypracovává dokumentaci systému kvality?
+Expected department: Představitel vedení útvaru pro kvalitu
+Expected dept rank in top_5: 3
+Top results:
+  1. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Dokumentace a indikátory kvality | score=0.8779
+     Desc: Odpovídá za zpracování dokumentů SŘK na celonemocniční úrovni dle standardů kvality ve spolupráci s příslušnými útvary FN Brno, sleduje a vyhodnocuje indikátory kvality na celonemocniční úrovni a ze závěrů navrhuje opatření k zvýšení efektivity SŘK v...
+  2. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Systém řízení kvality - metodické vedení | score=0.8677
+     Desc: Odpovídá za zpracování a řádný chod agend systému řízení kvality a bezpečí poskytovaných služeb (SŘK) ve FN Brno a metodické vedení útvarů FN Brno v této agendě.
+  3. Dept=Představitel vedení útvaru pro kvalitu | Process=Řízení kvality ÚVV | score=0.8559
+     Desc: Představitel vedení útvaru pro kvalitu je jmenován náměstkem pro VaV a je členem vedení útvaru. Koordinuje činnosti spojené s tvorbou, udržováním a zlepšováním SŘK útvaru.  Vypracovává a podílí se na tvorbě dokumentace systému kvality útvaru. V přípa...
+  4. Dept=Oddělení interního auditu a kontroly (OIAK) | Process=Systém řízení kvality - představitel vedení | score=0.8443
+     Desc: Vedení OIAK systematicky vytváří podmínky pro aplikaci normy systému kvality ve všech činnostech. Zaměstnanci jsou tvůrci a spolutvůrci směrnic a pracovních postupů systému řízení kvality a zajišťují výkon činností nutných k zajištění požadované kval...
+  5. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8196
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+================================================================================
+Case #11
+Question: Které oddělení spravuje datovou a telefonní infrastrukturu včetně ústředen a připojení FN Brno k internetu?
+Expected department: Oddělení systémové infrastruktury a Telco (OSIT)
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=Sekretariát Centra informatiky | Process=Podpora řízení a provozu | score=0.8641
+     Desc: Řízení služeb, provozu a správy IT pro FN Brno v odpovědnosti CI, podíl na strategickém řízení v oblasti IT celé FN Brno. Asistentka zajišťuje následující činnosti: 1.	Samostatnou činnost podle pokynů a příkazů NI - řízení služeb, provozu a správy IT...
+  2. Dept=Náměstek pro informatiku | Process=Strategie FN Brno | score=0.8623
+     Desc: Vytváří aktivní podporu strategie FN Brno v oblasti IT, poskytuje informace pro rozhodování při zavádění a rozvoji IT ve FN Brno, poskytuje odborné podklady pro obchodní a investiční SW a HW politiku FN Brno a pro výběrová řízení na dodavatele progra...
+  3. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8603
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+  4. Dept=Oddělení koncových stanic a podpory (OKOS) | Process=Správa a provoz ICT infrastruktury | score=0.8564
+     Desc: Oddělení koncových stanic a podpory (OKOS) zajišťuje efektivní a bezpečný provoz HW a SW vybavení pracovních stanic ve FN Brno a odpovídá za jejich řádný a bezchybný provoz.
+  5. Dept=Oddělení spisové služby | Process=Administrace IS a datové schránky | score=0.8556
+     Desc: Je administrátorem datové schránky FN Brno a IS WISPI-SSL a IS WISPI-ASA.
+================================================================================
+Case #12
+Question: Které oddělení spravuje většinu serverů, Active Directory a perimetrické firewally FN Brno?
+Expected department: Oddělení systémové infrastruktury (OSI)
+Expected dept rank in top_5: 4
+Top results:
+  1. Dept=Centrální velín | Process=Zajištění bezpečnosti areálů FN Brno | score=0.8650
+     Desc: Centrální velín zajišťuje technicko - bezpečnostní činnosti prostor a objektů FN Brno, včetně Úseku klimatizace a automatizace budov, zdravotnického dispečinku a Úseku zabezpečení objektů NBP a DN. Společný  centrální  dispečink  je umístěn v prostor...
+  2. Dept=Oddělení spisové služby | Process=Administrace IS a datové schránky | score=0.8592
+     Desc: Je administrátorem datové schránky FN Brno a IS WISPI-SSL a IS WISPI-ASA.
+  3. Dept=Sekretariát Centra informatiky | Process=Podpora řízení a provozu | score=0.8577
+     Desc: Řízení služeb, provozu a správy IT pro FN Brno v odpovědnosti CI, podíl na strategickém řízení v oblasti IT celé FN Brno. Asistentka zajišťuje následující činnosti: 1.	Samostatnou činnost podle pokynů a příkazů NI - řízení služeb, provozu a správy IT...
+  4. Dept=Oddělení systémové infrastruktury (OSI) | Process=Správa a provoz ICT infrastruktury | score=0.8554
+     Desc: OSI spravuje většinu serverů (kromě některých pod správou zdravotnické techniky). Active Directory a vzdálené připojení jsou v gesci OSI. Perimetrické firewally (výstupní) spadají pod OSI. Virtualizační prostředí (včetně NSX) je spravováno externí fi...
+  5. Dept=Náměstek pro informatiku | Process=Strategie FN Brno | score=0.8516
+     Desc: Vytváří aktivní podporu strategie FN Brno v oblasti IT, poskytuje informace pro rozhodování při zavádění a rozvoji IT ve FN Brno, poskytuje odborné podklady pro obchodní a investiční SW a HW politiku FN Brno a pro výběrová řízení na dodavatele progra...
+================================================================================
+Case #13
+Question: Kam se obrátit, pokud potřebujeme vyvinout nebo migrovat interní agendovou aplikaci na platformu Microsoft 365?
+Expected department: Oddělení nezdravotnických aplikací (ONA)
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Oddělení systémové infrastruktury (OSI) | Process=Externí aplikace | score=0.8365
+     Desc: OSI spravuje aplikace v rámci tenantu Microsoft 365 - konkrétně SharePoint a Teams. Některé nové nezdravotnické aplikace už přechází pod jiný útvar (paní Kodýtková). OSI také zpravuje externí aplikace v rámci tenantu M365.
+  2. Dept=Oddělení nezdravotnických aplikací (ONA) | Process=Vývoj aplikací | score=0.8307
+     Desc: Podpstata oddělení je vývoj aplikací -  od vývoje až po testování. Hlavní činnost je převod databází z LOTUS a tam, kde to dává smysl, se databáze převádí. Máme to podle důležisti, kdy kontaktujeme správce databáze. My se snažíme vzít databázi, aplik...
+  3. Dept=Oddělení nezdravotnických aplikací (ONA) | Process=Školení | score=0.8130
+     Desc: Úsek návodů na aplikace školí na MS WORD atp. Plus děláme osvětu o práci se systémy. Zaškoluje uživatele do redakčního systému v Sharepoint Online. ONA vytváří dokumentace k aplikacím včetně návodů pro uživatele a provádí dle potřeby uživatelská škol...
+  4. Dept=Oddělení zdravotnických aplikací (OZA) | Process=Propojení IT na pracoviště klinik | score=0.8098
+     Desc: Problém vidím u dlouhodobého financování a plánování. Je nutné provést selekci sálů vhodných pro videopřenosy a související technologie. Záznamy a konferenční sál, stejně jako komunikace mezi přednáškovými místnostmi a sály, jsou další oblastí, ktero...
+  5. Dept=Oddělení zdravotnických aplikací (OZA) | Process=Klinické informační systémy a zdravotnické aplikace | score=0.8091
+     Desc: Vedoucí oddělení aplikací upozorňuje, že chybí celková architektura. Analytik oddělení je aktuálně vytížen deseti paralelně probíhajícími projekty. Celé oddělení má 17 zaměstnanců, vedoucí oddělení spravuje aplikace, které využívá více než 20 uživate...
+================================================================================
+Case #14
+Question: Kdo koordinuje ICT projekty napříč FN Brno a připravuje podklady pro rozpočty Centra informatiky a VZMR?
+Expected department: Oddělení projektů a služeb IT (OPSIT)
+Expected dept rank in top_5: 3
+Top results:
+  1. Dept=Náměstek pro informatiku | Process=Strategie FN Brno | score=0.8727
+     Desc: Vytváří aktivní podporu strategie FN Brno v oblasti IT, poskytuje informace pro rozhodování při zavádění a rozvoji IT ve FN Brno, poskytuje odborné podklady pro obchodní a investiční SW a HW politiku FN Brno a pro výběrová řízení na dodavatele progra...
+  2. Dept=Sekretariát Centra informatiky | Process=Podpora řízení a provozu | score=0.8720
+     Desc: Řízení služeb, provozu a správy IT pro FN Brno v odpovědnosti CI, podíl na strategickém řízení v oblasti IT celé FN Brno. Asistentka zajišťuje následující činnosti: 1.	Samostatnou činnost podle pokynů a příkazů NI - řízení služeb, provozu a správy IT...
+  3. Dept=Oddělení projektů a služeb IT (OPSIT) | Process=ICT projekty | score=0.8667
+     Desc: Oddělení projektů a služeb (OPSIT) se zabývá koordinací, zpracováváním a řízením ICT projektů v rámci celé FN Brno, plní úkoly na úseku zpracovávání VZMR, klinických studií a hodnocení a další organizační služby pro zabezpečení chodu CI a FN Brno. So...
+  4. Dept=Oddělení systémové infrastruktury a Telco (OSIT) | Process=Rozvoj a modernizace síťové a telefonní infrastruktury | score=0.8542
+     Desc: Při plánování rozpočtu například nevíme, co nemocnice potřebuje - nemáme žádný plán dalšího rozvoje. CI není drahé, ale IT je drahé, a je nutné si uvědomit, kdo je vlastně garantem a zadavatelem. Nejvíc mě frustruje, když například lékař řekne, že ch...
+  5. Dept=OZT | Process=Realizace inovačních projektů | score=0.8527
+     Desc: OZT koordinuje a administrativně zajišťuje inovační projekty FN Brno. Jedná se o činnost, která je realizována projektově. V současné chvíli Jsou ve fázi realizace tři inovační projekty, jejichž výsledky budou využity na pracovištích nemocnice.  Námě...
+================================================================================
+Case #15
+Question: Kdo ve FN Brno připravuje rozpočty, controlling nákladů a výnosů a manažerský reporting pro vedení nemocnice?
+Expected department: Oddělení controllingu
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Rozpočtový proces | score=0.8761
+     Desc: Podílí se společně s OC na tvorbě a zpracování rozpočtů FN Brno, kontroluje jejich čerpání a schvaluje změny a přesuny v rámci nastavených schválených rozpočtů. Stanovuje finanční limity zdravotnických útvarů (vyjma léků, krve a SZM)
+  2. Dept=Analytické oddělení | Process=Rozpočty | score=0.8711
+     Desc: Zpracovává návrh rozpočtu mzdových a osobních nákladů FN Brno. Zajišťuje podklady pro rozpočty útvarů - stavy zaměstnanců. | Provádí predikce NEO - osobní náklady podle minulého roku a předpokládaných změn; poté se generuje rozpočet pro celou FN Brno...
+  3. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Cenotvorba | score=0.8672
+     Desc: Zajišťuje cenovou tvorbu pro potřeby FN Brno. Podílí se na přípravě a následném zpracování cenových kalkulací.
+  4. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Datové analýzy | score=0.8653
+     Desc: Předkládá vedení FN Brno požadované údaje a informace. Spolupracuje se zdravotnickými útvary v oblasti zdravotnické statistiky
+  5. Dept=Oddělení zdravotních pojišťoven | Process=Reporting | score=0.8619
+     Desc: Připravuje a odpovídá za správnost rozborů pro vedení FN Brno, EN a klinické útvary,
+================================================================================
+Case #16
+Question: Na které oddělení se obrátit ohledně modelace úhrad zdravotní péče a plánování výnosů nemocnice?
+Expected department: Oddělení controllingu
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Zdravotnické statistiky | score=0.8619
+     Desc: Zajišťuje a v plné míře odpovídá za správnost zdravotnické statistiky ve FN Brno. Předkládá návrhy na změny zdravotnické statistiky ve FN Brno.
+  2. Dept=Oddělení controllingu | Process=Výnosy | score=0.8618
+     Desc: Zpracovává modelace úhrad zdravotní péče, výpočet úhrad poskytnuté zdravotní péče. Zpracovává plán výnosů nemocnice. Zpracovává návrhy opatření směrem k odstranění slabých míst a naopak posílení té oblasti činnosti s nejvyšším přínosem (v oblasti kli...
+  3. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Cenové předpisy | score=0.8610
+     Desc: Sleduje platné cenové předpisy a zajišťuje jejich návaznosti na vnitronemocniční kalkulace.
+  4. Dept=Odd. vnitronemocničního účetnictví a financí | Process=vyhodnocování lekařské pohotovostní služby pro kraj | score=0.8581
+     Desc: není specifikováno
+  5. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Cenotvorba | score=0.8573
+     Desc: Zajišťuje cenovou tvorbu pro potřeby FN Brno. Podílí se na přípravě a následném zpracování cenových kalkulací.
+================================================================================
+Case #17
+Question: Kdo zajišťuje evidenci dlouhodobého majetku FN Brno, přípravu inventur a účetnictví DHM a DDHM?
+Expected department: Oddělení operativní evidence
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=Úsek administrativní podpory | Process=Evidence majetku | score=0.8597
+     Desc: Eviduje majetek FN Brno svěřený OPV.
+  2. Dept=Oddělení vzdělávání a péče o zaměstnance | Process=Personální a mzdový systém | score=0.8491
+     Desc: Eviduje a skenuje dokumenty zaměstnanců FN Brno o ukončeném vzdělávání v PMS. Eviduje e-learningové vzdělávání zaměstnanců v PMS. | Platí.
+  3. Dept=Materiálně-technické zásobování | Process=Nákup DDHM | score=0.8477
+     Desc: Zajišťuje průzkumy trhu a na dodavatele zboží do skladu MTZ. Zajišťuje nakupování DDHM do 40.000,- Kč, spotřebního materiálu, prádla a ND, který je v rámci FN Brno realizován. V plné míře odpovídá za dodržování nákupu v rámci pozitivních listů FN Brn...
+  4. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Cenotvorba | score=0.8449
+     Desc: Zajišťuje cenovou tvorbu pro potřeby FN Brno. Podílí se na přípravě a následném zpracování cenových kalkulací.
+  5. Dept=Oddělení vzdělávání a péče o zaměstnance | Process=Master of hospital management (MHM) | score=0.8426
+     Desc: Zajišťuje realizaci manažerského studijního programu FN Brno Master of hospital management (MHM). | Studium MHM je v současnosti ve třetím běhu. OVPZ studium administruje pro vlastní zaměstnance FN Brno. Výuka probíhá v pátek a sobotu; OVPZ má na tut...
+================================================================================
+Case #18
+Question: Které oddělení má na starosti dodavatelské a odběratelské faktury, bankovní operace a vedení účetních knih FN Brno?
+Expected department: Oddělení účtáren a informací
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Datové analýzy | score=0.8598
+     Desc: Předkládá vedení FN Brno požadované údaje a informace. Spolupracuje se zdravotnickými útvary v oblasti zdravotnické statistiky
+  2. Dept=Sekretariát ředitelství | Process=Základní dokumenty FN Brno | score=0.8584
+     Desc: Odpovídá za zpracování základních dokumentů FN Brno - Zřizovací listina, Statut FN Brno, Organizační řád FN Brno - a jejich aktualizaci.
+  3. Dept=Oddělení vzdělávání a péče o zaměstnance | Process=Personální a mzdový systém | score=0.8572
+     Desc: Eviduje a skenuje dokumenty zaměstnanců FN Brno o ukončeném vzdělávání v PMS. Eviduje e-learningové vzdělávání zaměstnanců v PMS. | Platí.
+  4. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8570
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+  5. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Rozpočtový proces | score=0.8554
+     Desc: Podílí se společně s OC na tvorbě a zpracování rozpočtů FN Brno, kontroluje jejich čerpání a schvaluje změny a přesuny v rámci nastavených schválených rozpočtů. Stanovuje finanční limity zdravotnických útvarů (vyjma léků, krve a SZM)
+================================================================================
+Case #19
+Question: Kam spadá evidence zásob, mzdy, pokladní operace a účetní závěrka nemocnice?
+Expected department: Oddělení účtáren a informací
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Zdravotnické statistiky | score=0.8478
+     Desc: Zajišťuje a v plné míře odpovídá za správnost zdravotnické statistiky ve FN Brno. Předkládá návrhy na změny zdravotnické statistiky ve FN Brno.
+  2. Dept=Oddělení účtáren a informací | Process=Zásoby | score=0.8477
+     Desc: Evidence nakupovaných zásob Evidence o stavu a pohybu materiálových zásob podle jednotlivých skladů a druhů zásob Podklady pro provádění fyzických inventur, zjištění a vypořádání inventarizačních rozdílů
+  3. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Statistické výkaznictví | score=0.8465
+     Desc: Zpracovává a v plné míře odpovídá za správnost ekonomických statistických výkazů, které jsou požadovány zřizovatelem, ČSÚ, ÚZIS a ostatními orgány. Odpovědnost nese pouze za výkazy zpracované ze strany OVÚF. Vyhotovuje a odpovídá za správnost veškerý...
+  4. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Rozpočtový proces | score=0.8427
+     Desc: Podílí se společně s OC na tvorbě a zpracování rozpočtů FN Brno, kontroluje jejich čerpání a schvaluje změny a přesuny v rámci nastavených schválených rozpočtů. Stanovuje finanční limity zdravotnických útvarů (vyjma léků, krve a SZM)
+  5. Dept=Odd. vnitronemocničního účetnictví a financí | Process=Klinické studie | score=0.8414
+     Desc: není specifikováno
+================================================================================
+Case #20
+Question: Kam se obrátit, pokud potřebuji vyřešit žádost podle zákona o svobodném přístupu k informacím nebo nakládání se zdravotnickou dokumentací?
+Expected department: Úsek obecných právních věcí
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Úsek medicínského práva | Process=Přístup k informacím | score=0.8421
+     Desc: Ověřuje, organizuje a vyřizuje žádosti klientů vztahující se k nakládání se zdravotnickou dokumentací pacientů FN Brno. Metodicky vede Úsek administrativní podpory v rozsahu, ve kterém Úsek administrativní podpory poskytuje kopie ze zdravotnické doku...
+  2. Dept=Úsek obecných právních věcí | Process=Přístup k informacím | score=0.8417
+     Desc: Vyřizuje agendu FN Brno o svobodném přístupu k informacím dle zák. č. 106/1999 Sb. v platném znění. Ověřuje, organizuje a vyřizuje žádosti klientů vztahující se k nakládání se zdravotnickou dokumentací pacientů FN Brno.
+  3. Dept=Úsek administrativní podpory | Process=Přístup k informacím | score=0.8333
+     Desc: Poskytuje ve vybraných administrativně a právně nekomplikovaných případech výpisy ze zdravotnické dokumentace.
+  4. Dept=Oddělení zdravotnických aplikací (OZA) | Process=Propojení IT na pracoviště klinik | score=0.8308
+     Desc: Problém vidím u dlouhodobého financování a plánování. Je nutné provést selekci sálů vhodných pro videopřenosy a související technologie. Záznamy a konferenční sál, stejně jako komunikace mezi přednáškovými místnostmi a sály, jsou další oblastí, ktero...
+  5. Dept=Oddělení nezdravotnických aplikací (ONA) | Process=Dokumentace | score=0.8272
+     Desc: Máme komplet přehled v kyber dokumentaci. ONA vytváří dokumentace k aplikacím včetně návodů pro uživatele a provádí dle potřeby uživatelská školení v rámci FN Brno. Úsek návodů na aplikace školí na MS WORD atp. Oddělení má kompletní přehled v dokumen...
+================================================================================
+Case #21
+Question: Kdo spravuje organizační strukturu FN Brno, systemizaci pracovních míst a připomínkuje organizační řády útvarů?
+Expected department: Oddělení organizace řízení
+Expected dept rank in top_5: 5
+Top results:
+  1. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8662
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+  2. Dept=Sekretariát ředitelství | Process=Organizace a plánování schůzek ředitele | score=0.8567
+     Desc: Odpovídá za organizaci a plánování schůzek ředitele FN Brno se zaměstnanci a dalšími subjekty.
+  3. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Systém řízení kvality - metodické vedení | score=0.8552
+     Desc: Odpovídá za zpracování a řádný chod agend systému řízení kvality a bezpečí poskytovaných služeb (SŘK) ve FN Brno a metodické vedení útvarů FN Brno v této agendě.
+  4. Dept=Sekretariát Centra informatiky | Process=Podpora řízení a provozu | score=0.8542
+     Desc: Řízení služeb, provozu a správy IT pro FN Brno v odpovědnosti CI, podíl na strategickém řízení v oblasti IT celé FN Brno. Asistentka zajišťuje následující činnosti: 1.	Samostatnou činnost podle pokynů a příkazů NI - řízení služeb, provozu a správy IT...
+  5. Dept=Oddělení organizace řízení | Process=Komise FN Brno | score=0.8531
+     Desc: Vede agendu Komisí v přímé podřízenosti ředitele, odpovídá za tvorbu a aktualizaci statutů komisí, návrhů pro jmenování a odvolání předsedů a členů komisí na základě požadavků předsedů komisí. | Oddělení vede strom, v němž eviduje, kdo přichází a odc...
+================================================================================
+Case #22
+Question: Který útvar zajišťuje na centrální úrovni organizaci a řízení, koordinaci strategických úkolů a systém řízení kvality FN Brno?
+Expected department: Kancelář ředitele
+Expected dept rank in top_5: 5
+Top results:
+  1. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Systém řízení kvality - metodické vedení | score=0.8818
+     Desc: Odpovídá za zpracování a řádný chod agend systému řízení kvality a bezpečí poskytovaných služeb (SŘK) ve FN Brno a metodické vedení útvarů FN Brno v této agendě.
+  2. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8720
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+  3. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Dokumentace a indikátory kvality | score=0.8666
+     Desc: Odpovídá za zpracování dokumentů SŘK na celonemocniční úrovni dle standardů kvality ve spolupráci s příslušnými útvary FN Brno, sleduje a vyhodnocuje indikátory kvality na celonemocniční úrovni a ze závěrů navrhuje opatření k zvýšení efektivity SŘK v...
+  4. Dept=Sekretariát Centra informatiky | Process=Podpora řízení a provozu | score=0.8631
+     Desc: Řízení služeb, provozu a správy IT pro FN Brno v odpovědnosti CI, podíl na strategickém řízení v oblasti IT celé FN Brno. Asistentka zajišťuje následující činnosti: 1.	Samostatnou činnost podle pokynů a příkazů NI - řízení služeb, provozu a správy IT...
+  5. Dept=Kancelář ředitele | Process=Oblast činnosti Kanceláře ředitele | score=0.8627
+     Desc: Nezdravotnický útvar zajišťuje činnosti v oblasti organizace a řízení, včetně koordinace a kontroly plnění strategických úkolů, ochrany osobních údajů FN Brno, spisové a archivní služby a řízení kvality a bezpečí poskytovaných služeb.
+================================================================================
+Case #23
+Question: Který člen vedení FN Brno zodpovídá za strategii vědy a výzkumu, propojení s Masarykovou univerzitou a schvalování účasti v projektech?
+Expected department: Náměstek pro VaV
+Expected dept rank in top_5: 2
+Top results:
+  1. Dept=Náměstek pro informatiku | Process=Strategie FN Brno | score=0.8402
+     Desc: Vytváří aktivní podporu strategie FN Brno v oblasti IT, poskytuje informace pro rozhodování při zavádění a rozvoji IT ve FN Brno, poskytuje odborné podklady pro obchodní a investiční SW a HW politiku FN Brno a pro výběrová řízení na dodavatele progra...
+  2. Dept=Náměstek pro VaV | Process=Strategie FN Brno | score=0.8374
+     Desc: Zajišťuje optimalizaci, propojení výzkumu FN Brno s MU v rámci plánované integrace, zvyšování výzkumného potenciálu FN Brno, schvaluje účast na projektech regionálních, vnitrostátních i mezinárodních a klinických hodnoceních.
+  3. Dept=OZT | Process=Realizace inovačních projektů | score=0.8227
+     Desc: OZT koordinuje a administrativně zajišťuje inovační projekty FN Brno. Jedná se o činnost, která je realizována projektově. V současné chvíli Jsou ve fázi realizace tři inovační projekty, jejichž výsledky budou využity na pracovištích nemocnice.  Námě...
+  4. Dept=Oddělení organizace řízení | Process=Komise FN Brno | score=0.8197
+     Desc: Vede agendu Komisí v přímé podřízenosti ředitele, odpovídá za tvorbu a aktualizaci statutů komisí, návrhů pro jmenování a odvolání předsedů a členů komisí na základě požadavků předsedů komisí. | Oddělení vede strom, v němž eviduje, kdo přichází a odc...
+  5. Dept=Sekretariát ředitelství | Process=Organizace a plánování schůzek ředitele | score=0.8175
+     Desc: Odpovídá za organizaci a plánování schůzek ředitele FN Brno se zaměstnanci a dalšími subjekty.
+================================================================================
+Case #24
+Question: Na který sekretariát patří administrativa odboru HTS a koordinace činností souvisejících s řízením kvality v rámci OHTS?
+Expected department: Sekretariát OHTS
+Expected dept rank in top_5: None
+Top results:
+  1. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Dokumentace a indikátory kvality | score=0.8490
+     Desc: Odpovídá za zpracování dokumentů SŘK na celonemocniční úrovni dle standardů kvality ve spolupráci s příslušnými útvary FN Brno, sleduje a vyhodnocuje indikátory kvality na celonemocniční úrovni a ze závěrů navrhuje opatření k zvýšení efektivity SŘK v...
+  2. Dept=Systém řízení kvality - Sekretariát ředitelství (SŘK) | Process=Systém řízení kvality - metodické vedení | score=0.8399
+     Desc: Odpovídá za zpracování a řádný chod agend systému řízení kvality a bezpečí poskytovaných služeb (SŘK) ve FN Brno a metodické vedení útvarů FN Brno v této agendě.
+  3. Dept=Náměstek pro HTS | Process=Strategické řízení | score=0.8276
+     Desc: Je zodpovědný za řízení OHTS. Zajišťuje průběžnou a následnou kontrolu hospodářsko-technické správy v rámci celé FN Brno.
+  4. Dept=Sekretariát ředitelství | Process=Kontrola vyřízení požadavků útvarů | score=0.8220
+     Desc: Odpovídá za kontrolu vyřízení požadavků útvarů FN Brno na ředitele FN Brno v oblasti cestovních příkazů, schvalování služebních telefonů a SIM karet a dalších požadavků útvarů.
+  5. Dept=Sekretariát ředitelství | Process=Kontrola plnění úkolů ředitele | score=0.8211
+     Desc: Zajišťuje kontrolu plnění úkolů zadaných ředitelem FN Brno.
+================================================================================
+Case #25
+Question: Které oddělení realizuje nákupy investičního majetku mimo staveb, vede agendu veřejných zakázek na technologie a připravuje podklady pro zařazení nových přístrojů do majetku?
+Expected department: OBO
+Expected dept rank in top_5: 3
+Top results:
+  1. Dept=ORI | Process=Evidence veřejných zakázek | score=0.8450
+     Desc: Rozpracované investiční akce mají své složky na sdíleném úložišti MS Teams a na disku N, kam se vkládají všechny podklady. Dotčená pracoviště mají přístup k těm podkladů, které jsou pro ně relevantní. V papírové podobě jsou pak podklady a dokumentace...
+  2. Dept=Úsek veřejných zakázek pro oblast provozně-technickou | Process=Interní předpisy | score=0.8414
+     Desc: Posuzuje návrhy interní řízené dokumentace mimo OPV.
+  3. Dept=OBO | Process=Nákup dotovaných komodit | score=0.8409
+     Desc: OBO realizuje nákup komodit,které nejsou součástí stavby. Pokud se jedná komoditu, která je financována formou dotace, spolupracuje OBO s OŘP (v případě dotací z evropských fondů) nebo s ORI (v případě národních dotací). Veřejné zakázky musí být real...
+  4. Dept=OBO | Process=Realizace nákupu | score=0.8403
+     Desc: Nákup komodity v kompetenci OBO zahrnuje pořizování veškerého investičního majetku s výjimkou stavebních investic a těch, které spadají do činností jiných útvarů FN Brno, nákup vybraných služeb a spotřebního materiálu (ve vymezených případech). Nepat...
+  5. Dept=OBO | Process=Evidence majetku | score=0.8398
+     Desc: Při zářazení nově pořízené technologie do majetku spolupracuje OBO s Oddělením operativní evidence, pro které OBO zajišťuje podklady a Oddělení operativní evidence přiděluje majetku číslo. Při připravě podkladů pro zařazení do majetku spoluiepracuje ...

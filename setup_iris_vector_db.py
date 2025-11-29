@@ -179,6 +179,10 @@ for _, row in final_df.iterrows():
             "FullText": full_text_chunk
         })
 
+import numpy as np
+
+# After you have final_df with columns:
+# Department, ProcessName, Description (chunk), SourceFile, Vector (list of floats)
 # Create a new DataFrame from chunks
 final_df = pd.DataFrame(chunked_rows)
 print(f"Created {len(final_df)} chunks from {len(df_list)} files.")
@@ -190,6 +194,25 @@ texts_to_embed = ["passage: " + text for text in final_df["FullText"].tolist()]
 
 embeddings = model.encode(texts_to_embed, normalize_embeddings=True, show_progress_bar=True)
 final_df["Vector"] = embeddings.tolist()
+
+# Convert vectors to numpy arrays
+final_df["Vector_np"] = final_df["Vector"].apply(lambda v: np.array(v, dtype="float32"))
+
+# Define a key that identifies one process
+group_cols = ["Department", "ProcessName", "SourceFile"]
+
+agg_df = (
+    final_df
+    .groupby(group_cols)
+    .agg({
+        "Description": lambda chunks: " ".join(chunks),      # full description
+        "Vector_np":   lambda vs: np.mean(np.stack(vs), axis=0),
+    })
+    .reset_index()
+)
+
+# Back to list for storage in IRIS
+agg_df["Vector"] = agg_df["Vector_np"].apply(lambda v: v.tolist())
 
 # ---------------------------------------------------------
 # 4. CREATE TABLE IN IRIS
@@ -229,7 +252,7 @@ VALUES (?, ?, ?, ?, TO_VECTOR(?, DOUBLE))
 # Prepare data for executemany
 # Note: Vector must be converted to string for IRIS driver
 rows_to_insert = []
-for _, row in final_df.iterrows():
+for _, row in agg_df.iterrows():
     rows_to_insert.append([
         str(row["Department"]),
         str(row["ProcessName"]),

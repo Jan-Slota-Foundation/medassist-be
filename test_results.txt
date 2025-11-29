@@ -29,3 +29,19 @@ Dept: Personální oddělení
 Process: Ukončování pracovních poměrů
 Desc: Zajišťuje personální a mzdovou agendu v oblasti ukončování pracovních poměrů. | Výstupní list je elektronický. Personální oddělení jej vyplní, ostatní útvary potvrzují elektronicky (IT - karta, klinika - klíče, razítka). Zaměstnanci dostávají informační dopis s povinnostmi. Část procesu (e-mailová komunikace) není elektronizována.
 --------------------
+
+Dept: Materiálně-technické zásobování
+Process: Zásobování a fasování
+Desc: Zajišťuje a v plné míře odpovídá za sledování pohybu zásob skladů MTZ dle jednotlivých sortimentních typů.
+Sleduje pohyb zboží a odpovídá za zamezení a vytváření nadnormativních zásob.
+--------------------
+
+Dept: Personální oddělení
+Process: Ukončování pracovních poměrů
+Desc: Zajišťuje personální a mzdovou agendu v oblasti ukončování pracovních poměrů. | Výstupní list je elektronický. Personální oddělení jej vyplní, ostatní útvary potvrzují elektronicky (IT - karta, klinika - klíče, razítka). Zaměstnanci dostávají informační dopis s povinnostmi. Část procesu (e-mailová komunikace) není elektronizována.
+--------------------
+
+Dept: Analytické oddělení
+Process: Rozpočty
+Desc: Zpracovává návrh rozpočtu mzdových a osobních nákladů FN Brno. Zajišťuje podklady pro rozpočty útvarů - stavy zaměstnanců. | Provádí predikce NEO - osobní náklady podle minulého roku a předpokládaných změn; poté se generuje rozpočet pro celou FN Brno. Stavy zaměstnanců se předělávají z Lotus Notes do nového systému - databáze bude samostatná s ohledem na avizované zrušení LN do 31. 12.  2026.
+--------------------
