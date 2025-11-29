@@ -1,0 +1,31 @@
+
+Dept: 
+Process: Zpracování účetních dokladů
+Desc: I když je uzavřená smlouva s dodavatelem, je vytvořena ve Navisoin objednávka, čímž se případ zaeviduje. Po dokončení díla a vystavení faktury, je faktura fyzicky doručena z EO na ORI, kde je faktura doplněna o košilku. Zároveň dojde k rozdělení nákladu na NS, aby mohly být správně rozděleny náklady a zařazeno do majetku. ORI podepisuje doklad jako příkazce a faktura se vrací na EO, které ji proplatí dodavateli. EO následně fakturu zaeviduje.
+--------------------
+
+Dept: Úsek administrativní podpory
+Process: Smlouvy
+Desc: Uzavírá vybrané formulářové smlouvy.
+--------------------
+
+Dept: Úsek administrativní podpory
+Process: Spisová služba
+Desc: Zajišťuje skartační řízení,
+--------------------
+
+Dept: Materiálně-technické zásobování
+Process: Zásobování a fasování
+Desc: Zajišťuje a v plné míře odpovídá za sledování pohybu zásob skladů MTZ dle jednotlivých sortimentních typů.
+Sleduje pohyb zboží a odpovídá za zamezení a vytváření nadnormativních zásob.
+--------------------
+
+Dept: Úsek administrativní podpory
+Process: Smlouvy
+Desc: Uzavírá vybrané formulářové smlouvy.
+--------------------
+
+Dept: Personální oddělení
+Process: Ukončování pracovních poměrů
+Desc: Zajišťuje personální a mzdovou agendu v oblasti ukončování pracovních poměrů. | Výstupní list je elektronický. Personální oddělení jej vyplní, ostatní útvary potvrzují elektronicky (IT - karta, klinika - klíče, razítka). Zaměstnanci dostávají informační dopis s povinnostmi. Část procesu (e-mailová komunikace) není elektronizována.
+--------------------

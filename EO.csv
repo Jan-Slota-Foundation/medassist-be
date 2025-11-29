@@ -1,0 +1,95 @@
+oddeleni,proces,popis_procesu,vazba_na_org_rad
+Oddělení controllingu,Výnosy,,"Zpracovává modelace úhrad zdravotní péče, výpočet úhrad poskytnuté zdravotní péče."
+Oddělení controllingu,Výnosy,,Zpracovává plán výnosů nemocnice.
+Oddělení controllingu,Výnosy,,"Zpracovává návrhy opatření směrem k odstranění slabých míst a naopak posílení té oblasti činnosti s nejvyšším přínosem (v oblasti klinických dat), vše s ohledem na dostupné zdroje nemocnice"
+Oddělení controllingu,Rozpočtování,,Zajišťuje stanovení ukazatelů hodnocení a jejich cílových hodnot nemocnice a následně i zdravotnických/nezdravotnických útvarů.
+Oddělení controllingu,Rozpočtování,,"Stanovuje finanční limity zdravotnických útvarů (léky, krev a SZM)."
+Oddělení controllingu,Rozpočtování,,Provádí vyhodnocování ukazatelů a sledování odchylek.
+Oddělení controllingu,Rozpočtování,,Zpracovává metodiku tvorby rozpočtů
+Oddělení controllingu,Náklady,,"Zajišťuje metodické vedení a správu tvorby NS, klíčů k rozúčtování vnitronákladů, účetních schémat."
+Oddělení controllingu,Náklady,,"Provádí analytické práce v oblasti sledování nákladů, trendy plnění ukazatelů, komentování vývoje a jeho dopadů na nemocnici - příprava a zpracování reportingu pro vedení nemocnice a medicínských/ nemedicínských útvarů"
+Oddělení controllingu,Smlouvy,,Provádí posuzování smluv strategického charakteru
+Oddělení controllingu,Data,,"Provádí metodický dohled nad kvalitou dat produkčních systémů, které vstupují do datového skladu (IS AMIS, IS MIS, IS Navision Attain)"
+Oddělení controllingu,Reporting,,"Zpracovává metodickou část v oblasti správy MIS a Cognos, vč. tvorby reportů"
+Oddělení controllingu,Reporting,,Monitoruje základní finanční ukazatele
+Oddělení controllingu,Reporting,,Spolupracuje s UZIS na projektu DRG restart
+Oddělení controllingu,Daně,,Zpracování daňového přiznání k dani z nemovitých věcí
+Oddělení operativní evidence,Majetek,,Vedení komplexní souhrnné ekonomické agendy organizace za oblast majetku FN Brno
+Oddělení operativní evidence,Majetek,,Komplexní ekonomické rozbory za oblast investičního účetnictví
+Oddělení operativní evidence,Majetek,,Zpracování ročních statistických výkazů za oblast dlouhodobého majetku komplexní agendu operativní evidence
+Oddělení operativní evidence,Majetek,,Komplexní příprava a zajištění fyzických inventur  DHM a DDHM  ve FN Brno včetně vypořádání inventarizačních rozdílů
+Oddělení operativní evidence,Evidence majetku,,Dodržování platných zákonných norem a neprodlené promítnutí legislativních změn do evidence majetku
+Oddělení operativní evidence,Evidence majetku,,Evidence majetku získaného převodem vlastnictví nebo převodem příslušnosti hospodaření k majetku
+Oddělení operativní evidence,Majetek,,"Dokladové zpracování výluk, převodů a prodeje majetku FN Brno"
+Oddělení operativní evidence,Účetnictví DHM a DDHM,,Proúčtování účetních operací v souvislosti s DHM a DDHM
+Oddělení operativní evidence,Účetnictví DHM a DDHM,,Výočet a účtování účetních odpisů dlouhodobého majetku
+Oddělení operativní evidence,Účetnictví DHM a DDHM,,Výpočet daňových odpisů dlouhodobého majetku a jejich evidenci
+Oddělení operativní evidence,Účetnictví DHM a DDHM,,Zpracování údajů pro pomocný analytický přehled
+Oddělení operativní evidence,Účetnictví DHM a DDHM,,Zpracování dokladové inventarizace účtů souvisejících s účtováním majetku
+Oddělení operativní evidence,,,Odsouhlasení investičního okruhu
+Oddělení operativní evidence,Dotace,,Spolupráce na kompletaci a předávání dokumentace související s investičními dotacemi v rámci kontrol ve FN Brno
+Oddělení operativní evidence,Interní předpisy,,Tvorba a dodržování interní řízené dokumentace v oblasti majetku
+Oddělení operativní evidence,Škody,,Spolupráce s OPV při řešení škod zjištěných na majetku FN Brno a vypořádání majetkových škod z hlediska evidence a účetnictví
+Oddělení účtáren a informací,Interní předpisy,,Tvorba a dodržování interní řízené dokumentace v oblasti účetnictví
+Oddělení účtáren a informací,Dodavatelský řetězec,,Evidence a plnění finančních závazků vůči dodavatelům a ostatním věřitelům (saldokonto dodavatelů)
+Oddělení účtáren a informací,Odběratelský řetězec,,Evidence a plnění finančních pohledávek odběratelů a ostatních dlužníků (saldokonto odběratelů)
+Oddělení účtáren a informací,Banky,,"Zúčtování finančních operací s peněžními ústavy (výpisy z bankovních účtů, sledování příkazů k úhradě)"
+Oddělení účtáren a informací,Účetnictví DHM a DDHM,,Evidence a plnění závazků vůči finančním úřadům z titulu přímých a nepřímých daní
+Oddělení účtáren a informací,Účetnictví DHM a DDHM,,Vedení oblasti pokladních operací
+Oddělení účtáren a informací,Účetnictví DHM a DDHM,,"Vedení účetních knih, zejména deníků, hlavní knihy a analytických účtů"
+Oddělení účtáren a informací,Účetnictví DHM a DDHM,,Evidence a zaúčtování investičních faktur
+Oddělení účtáren a informací,Účetnictví DHM a DDHM,,Organizaci a řízení účetní závěrky
+Oddělení účtáren a informací,Účetnictví DHM a DDHM,,Vyhotovování účetních výkazů podle potřeb řízení
+Oddělení účtáren a informací,Mzdy,,Rozúčtování mezd na příslušné účty účtového rozvrhu
+Oddělení účtáren a informací,Faktury,,Archivace účetních dokladů včetně investičních faktur
+Oddělení účtáren a informací,Faktury,,Likvidaci dodavatelských faktur
+Oddělení účtáren a informací,Reporting,,Sledování nákladů a výnosů ve vztahu k vnitronemocničním útvarům
+Oddělení účtáren a informací,Reporting,,"Sledování nákladů a výnosů podle služeb, popř. výrobků včetně podkladů pro sestavení výsledných kalkulací"
+Oddělení účtáren a informací,Reporting,,Vedení pehledů o nevyfakturovaných dodávkách a materiálu na cestě
+Oddělení účtáren a informací,Reporting,,"Zpracování ekonomických výkazů požadovaných zřizovatelem, ČSÚ a ostatními orgány. Odpovědnost nese OÚI pouze za data zpracovaná ve výkazech účetními OÚI."
+Oddělení účtáren a informací,Reporting,,Zpracování výkazů a údajů pro Pomocný analytický přehled
+Oddělení účtáren a informací,Zásoby,,Evidence nakupovaných zásob
+Oddělení účtáren a informací,Zásoby,,Evidence o stavu a pohybu materiálových zásob podle jednotlivých skladů a druhů zásob
+Oddělení účtáren a informací,Zásoby,,"Podklady pro provádění fyzických inventur, zjištění a vypořádání inventarizačních rozdílů"
+Oddělení účtáren a informací,Samoplátci,,Ve spolupráci s OZP zajištění agendy samoplátců ve FN Brno
+Oddělení účtáren a informací,Evidence,,Evidence veškerých provozních dotací přidělených zřizovatelem a ostatními orgány evidenci a komplexní ekonomickou agendu grantových úkolů v rámci FN Brno
+Oddělení účtáren a informací,Evidence,,Evidence sponzorských darů a jiných darů a jejich čerpání
+Oddělení účtáren a informací,Evidence,,Zpracování agendy cestovních příkazů
+Oddělení účtáren a informací,Evidence,,Evidence čerpání finančních prostředků na kongresy
+Oddělení účtáren a informací,Evidence,,"Sledování čerpání FKSP podle jednotlivých položek (půjčky, sociální výpomoci, rekreace atp.) v souladu s kolektivní smlouvou, předpisem FKSP a platnou legislativou"
+Oddělení zdravotních pojišťoven,Výkaznictví,,Zajišťuje a v plné míře odpovídá za správnost výkaznictví směrem ke zdravotním pojišťovnám.
+Oddělení zdravotních pojišťoven,Výkaznictví,,Zajišťuje kontrolní činnost v oblasti výkaznictví zdravotních služeb
+Oddělení zdravotních pojišťoven,Výkaznictví,,Provádí analýzy jednotlivých rizikových oblastí činnosti FN Brno a stanovování zaměření kontroly ve vztahu ke zdravotním pojišťovnám.
+Oddělení zdravotních pojišťoven,Výkaznictví,,Provádí kontroly ve specializované oblasti vykazování zdravotních služeb (včetně kontroly nasmlouvání a vykazování léčivých přípravků ATC skupin vázaných na specializovaná pracoviště - centra FN Brno).
+Oddělení zdravotních pojišťoven,Samoplátci,,Zajišťuje a v plné míře odpovídá za metodické vedení týkající se agendy samoplátců a cizinců ve FN Brno.
+Oddělení zdravotních pojišťoven,Výkony,,Zpracovává a odpovídá za správnost pasportizace výkonů.
+Oddělení zdravotních pojišťoven,Reporting,,"Připravuje a odpovídá za správnost rozborů pro vedení FN Brno, EN a klinické útvary,"
+Oddělení zdravotních pojišťoven,Rozpočtování,,"Ve spolupráci s OÚI sleduje úhradu závazků ze strany ZP, stanovuje finanční limity medicínských útvarů týkající se spotřeby léčiv vázaných na specializovaná pracoviště - centra (podklady pro OC),"
+Oddělení zdravotních pojišťoven,Revizní činnost,,"Koordinuje proces oběhu vybraných žádanek na revizní lékaře ZP a vede jejich evidenci. Postupuje dle platného příkazu ředitele FN Brno ""Postup pro předkládání žádosti reviznímu lékaři o schválení úhrady léčivého přípravku (LP), který není v platném číselníku a/nebo nemá stanovenou úhradu SUKL a pro předepisování receptu po schválení úhrady RL ZP""."
+Oddělení zdravotních pojišťoven,Revizní činnost,,"Zajišťuje součinnosti s orgány vnější kontroly - zejména se zdravotními pojišťovnami při fyzických revizích, kterých se účastní Interní revizní lékař."
+Oddělení zdravotních pojišťoven,Revizní činnost,,Analyzuje výsledky revizní činnosti zdravotních pojišťoven a předkládá návrhy opatření k odstranění zjištěných nedostatků.
+Oddělení zdravotních pojišťoven,DRG,,Spolupracuje na zavádění systému DRG ve FN Brno.
+Oddělení zdravotních pojišťoven,Reportování,,"Zajišťuje datosběr PeK, KDIN, KDN, KDO, DRHO, GPK - NBP, NO."
+Kodérské oddělení,DRG,,Zodpovídá za správné zařazení případů hospitalizace v systému DRG
+Kodérské oddělení,Výkony,,"Zajišťuje finální část vykazování zdravotní péče, tj. přiřazení kódů MKN-10 popsaným diagnostickým stavům, zařazení do příslušné DRG baze"
+Kodérské oddělení,Výkony,,Upozorňuje na nesrovnalosti v propouštěcí zprávě
+Kodérské oddělení,Výkony,,Kontroluje správnost vykázání výkonů v hospitalizačním případu
+Kodérské oddělení,DRG,,Kontroluje správnost vykázání DRG markerů pro IR-DRG i pro CZ-DRG
+Kodérské oddělení,DRG,,Spolupracuje s ÚZIS na projektu DRG Restart
+Oddělení správy ekonomického a informačního systému,Informační systém,,Odborná správa aplikační vrstvy ekonomického informačního systému (EIS).
+Oddělení správy ekonomického a informačního systému,Informační systém,,"Metodické usměrňování uživatelů, definování jejich problémů a jejich řešení se všemi účastníky správy systému, např. se správou operačních systémů databází, sítí, případně dodavateli."
+Oddělení správy ekonomického a informačního systému,Informační systém,,Definování vazeb mezi aplikacemi systémů výpočetní techniky a zajišťování modulů pro jejich propojování.
+Oddělení správy ekonomického a informačního systému,Informační systém,,Správa aplikační vrstvy lékárenského informačního systémů včetně zajištění a kontroly integračních vazeb do finančního účetnictví.
+Odd. vnitronemocničního účetnictví a financí,Statistické výkaznictví,,"Zpracovává a v plné míře odpovídá za správnost ekonomických statistických výkazů, které jsou požadovány zřizovatelem, ČSÚ, ÚZIS a ostatními orgány. Odpovědnost nese pouze za výkazy zpracované ze strany OVÚF.
+Vyhotovuje a odpovídá za správnost veškerých statistických výkazů v oblasti zdravotnické statistiky, které vyžadují externí orgány."
+Odd. vnitronemocničního účetnictví a financí,Vnitřní směrnice,,Podílí se na přípravě a zpracování vnitronemocničních směrnic
+Odd. vnitronemocničního účetnictví a financí,Cenotvorba,,Zajišťuje cenovou tvorbu pro potřeby FN Brno. Podílí se na přípravě a následném zpracování cenových kalkulací.
+Odd. vnitronemocničního účetnictví a financí,Cenové předpisy,,Sleduje platné cenové předpisy a zajišťuje jejich návaznosti na vnitronemocniční kalkulace.
+Odd. vnitronemocničního účetnictví a financí,Vnitronemocniční účetnictví,,Komplexně zajišťuje a odpovídá za správnost vnitronemocničního účetnictví.
+Odd. vnitronemocničního účetnictví a financí,Zdravotnické statistiky,,Zajišťuje a v plné míře odpovídá za správnost zdravotnické statistiky ve FN Brno.
+Odd. vnitronemocničního účetnictví a financí,Zdravotnické statistiky,,Předkládá návrhy na změny zdravotnické statistiky ve FN Brno.
+Odd. vnitronemocničního účetnictví a financí,Datové analýzy,,Předkládá vedení FN Brno požadované údaje a informace. Spolupracuje se zdravotnickými útvary v oblasti zdravotnické statistiky
+Odd. vnitronemocničního účetnictví a financí,Rozpočtový proces,,"Podílí se společně s OC na tvorbě a zpracování rozpočtů FN Brno, kontroluje jejich čerpání a schvaluje změny a přesuny v rámci nastavených schválených rozpočtů. Stanovuje finanční limity zdravotnických útvarů (vyjma léků, krve a SZM)"
+Odd. vnitronemocničního účetnictví a financí,Limity zdravotnických útvarů,,
+Odd. vnitronemocničního účetnictví a financí,Klinické studie,,není specifikováno
+Odd. vnitronemocničního účetnictví a financí,vyhodnocování lekařské pohotovostní služby pro kraj,,není specifikováno
