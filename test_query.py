@@ -181,6 +181,101 @@ def search_within_main_department(
 
 
 # ---------------------------------------------------------
+# SEARCH - STEP 3: FLAT SEARCH (VECTOR + IFIND)
+# ---------------------------------------------------------
+def search_process_vector(
+    conn: iris.IRISConnection,
+    model: SentenceTransformer,
+    question: str,
+    top_k: int = 30,
+) -> List[Dict[str, Any]]:
+    """
+    Vector search over Hospital.ProcessVectors (flat).
+    """
+    cursor = conn.cursor()
+    query = f"query: {question}"
+    q_vec = model.encode(query, normalize_embeddings=True).tolist()
+    q_vec_str = str(q_vec)
+
+    sql = f"""
+    SELECT TOP {top_k}
+        MainDepartment,
+        Department,
+        ProcessName,
+        Description,
+        SourceFile,
+        VECTOR_DOT_PRODUCT(ProcessVector, TO_VECTOR(?, DOUBLE)) AS score
+    FROM {TABLE_NAME}
+    ORDER BY score DESC
+    """
+
+    cursor.execute(sql, [q_vec_str])
+    rows = cursor.fetchall()
+
+    return [
+        {
+            "MainDepartment": row[0],
+            "Department": row[1],
+            "ProcessName": row[2],
+            "Description": row[3],
+            "SourceFile": row[4],
+            "score": float(row[5]),
+            "method": "vector"
+        }
+        for row in rows
+    ]
+
+
+def search_process_ifind(
+    conn: iris.IRISConnection,
+    question: str,
+    top_k: int = 30,
+) -> List[Dict[str, Any]]:
+    """
+    Text search over Hospital.ProcessVectors using iFind.
+    """
+    cursor = conn.cursor()
+    
+    # Simple keyword extraction or just pass the query.
+    # For %FIND, we can use the whole string if it's simple.
+    # Let's try to just pass the query first.
+    # Note: %FIND might require specific syntax for multiple words.
+    # We'll try to use the query as is.
+    
+    sql = f"""
+    SELECT TOP {top_k}
+        MainDepartment,
+        Department,
+        ProcessName,
+        Description,
+        SourceFile,
+        0.0 AS score
+    FROM {TABLE_NAME}
+    WHERE Description %FIND ?
+    """
+
+    try:
+        cursor.execute(sql, [question])
+        rows = cursor.fetchall()
+    except Exception as e:
+        print(f"iFind search failed: {e}")
+        return []
+
+    return [
+        {
+            "MainDepartment": row[0],
+            "Department": row[1],
+            "ProcessName": row[2],
+            "Description": row[3],
+            "SourceFile": row[4],
+            "score": 0.0, # iFind doesn't return a score easily in this syntax
+            "method": "ifind"
+        }
+        for row in rows
+    ]
+
+
+# ---------------------------------------------------------
 # BUILD PAYLOAD – MAIN DEPARTMENTS
 # ---------------------------------------------------------
 def build_agent_payload_main(

@@ -7,7 +7,7 @@ from sentence_transformers import SentenceTransformer
 # Constants
 MAIN_DEPT_TABLE = "Hospital.MainDeptVectors"
 PROCESS_TABLE = "Hospital.ProcessVectors"
-AGENT_URL = "https://hadedvade.app.n8n.cloud/webhook/c09e05fe-34af-45f7-a76b-2b867729acbf"
+AGENT_URL = "https://mnau.app.n8n.cloud/webhook/ranker-oddeleni"
 
 def _shorten_text(s: Optional[str], max_chars: int = 200) -> Optional[str]:
     if s is None:
@@ -362,3 +362,85 @@ def perform_advanced_search(
         "best_sub_department": best_process,
         "all_sub_departments": reranked_processes
     }
+
+def search_process_ifind(
+    conn,
+    query: str,
+    top_k: int = 30,
+) -> List[Dict[str, Any]]:
+    """
+    Text search over Hospital.ProcessVectors using iFind.
+    """
+    cursor = conn.cursor()
+    
+    # iFind search query
+    sql = f"""
+    SELECT TOP {top_k}
+        MainDepartment,
+        Department,
+        ProcessName,
+        Description,
+        SourceFile
+    FROM {PROCESS_TABLE}
+    WHERE %ID %FIND search_index(ProcessDescIdx, ?)
+    """
+
+    try:
+        cursor.execute(sql, [query])
+        rows = cursor.fetchall()
+    except Exception as e:
+        print(f"iFind search failed: {e}")
+        return []
+
+    # iFind doesn't return a score by default in this simple query, 
+    # so we assign a default score or maybe we can get rank?
+    # For now, we'll just use a placeholder score since we are reranking anyway.
+    return [
+        {
+            "MainDepartment": row[0],
+            "Department": row[1],
+            "ProcessName": row[2],
+            "Description": row[3],
+            "SourceFile": row[4],
+            "score": 1.0, # Placeholder score
+        }
+        for row in rows
+    ]
+
+def perform_ifind_search(
+    conn,
+    query: str,
+    agent_url: str = AGENT_URL,
+    debug: bool = False
+) -> Dict[str, Any]:
+    """
+    Executes the search pipeline using iFind + Rerank:
+    1. Search Processes using iFind -> Rerank
+    """
+    # 1. Process Search (iFind)
+    process_results = search_process_ifind(
+        conn, query, top_k=30
+    )
+    
+    if not process_results:
+        return {"error": "No results found with iFind"}
+
+    # 2. Rerank Processes
+    reranked_processes = rerank_sub_with_agent(
+        agent_url=agent_url,
+        query=query,
+        results=process_results,
+        max_hits_for_agent=5,
+        debug=debug
+    )
+    
+    if not reranked_processes:
+        return {"error": "No sub-department found after reranking", "raw_results": process_results[:5]}
+
+    best_process = reranked_processes[0]
+    
+    return {
+        "best_sub_department": best_process,
+        "all_sub_departments": reranked_processes
+    }
+

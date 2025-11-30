@@ -6,6 +6,7 @@ from sentence_transformers import SentenceTransformer
 import csv
 from pathlib import Path
 import json
+from advanced_search import perform_advanced_search, perform_ifind_search
 
 app = FastAPI(
     title="Vector DB Search API",
@@ -361,6 +362,75 @@ async def search_with_reorder_endpoint(
             ).model_dump()
         )
 
+@app.post("/advanced-search", responses={500: {"model": ErrorResponse}})
+async def advanced_search_endpoint(
+    prompt: str = Query(..., description="Search query"),
+    debug: bool = Query(False, description="Enable debug output")
+):
+    """
+    Perform advanced two-step search with agent reranking.
+    """
+    import time
+    start_time = time.time()
+    
+    try:
+        conn = get_db_connection()
+        result = perform_advanced_search(conn, model, prompt, debug=debug)
+        conn.close()
+        
+        execution_time = time.time() - start_time
+        
+        return {
+            "status": "success",
+            "query": prompt,
+            "result": result,
+            "execution_time": round(execution_time, 3)
+        }
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=ErrorResponse(
+                status="error",
+                error="Advanced search failed",
+                details=str(e)
+            ).model_dump()
+        )
+
+
+@app.post("/search-ifind", responses={500: {"model": ErrorResponse}})
+async def search_ifind_endpoint(
+    prompt: str = Query(..., description="Search query"),
+    debug: bool = Query(False, description="Enable debug output")
+):
+    """
+    Perform search using iFind (text search) followed by agent reranking.
+    """
+    import time
+    start_time = time.time()
+    
+    try:
+        conn = get_db_connection()
+        result = perform_ifind_search(conn, prompt, debug=debug)
+        conn.close()
+        
+        execution_time = time.time() - start_time
+        
+        return {
+            "status": "success",
+            "query": prompt,
+            "result": result,
+            "execution_time": round(execution_time, 3)
+        }
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=ErrorResponse(
+                status="error",
+                error="iFind search failed",
+                details=str(e)
+            ).model_dump()
+        )
+
 
 @app.get("/health")
 async def health_check():
@@ -392,6 +462,7 @@ async def root():
             "search": "/search?prompt=your_query&top_k=5 (POST) - Vector similarity search only",
             "reorder": "/reorder (POST) - Enrich search results with context and prepare for LLM reranking",
             "search_with_reorder": "/search-with-reorder?prompt=your_query&top_k=5 (POST) - Combined search + enrich in one call",
+            "search_ifind": "/search-ifind?prompt=your_query (POST) - iFind text search + agent reranking",
             "health": "/health (GET)",
             "docs": "/docs"
         },
